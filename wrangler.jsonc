@@ -1,0 +1,7 @@
+{
+  "name": "abelity-website",
+  "compatibility_date": "2026-12-26",
+  "assets": {
+    "directory": "./out"
+  }
+}
